@@ -5,7 +5,7 @@ output "vultr_firewall_group_id" {
 
 output "reserved_ip_id" {
   value       = one(vultr_reserved_ip.scan_vm[*].id)
-  description = "Reserved IP resource ID, for the create API's reserved_ipv4 field. Null when reserved_ip_enabled is false."
+  description = "Reserved IP resource ID, for the create API's reserved_ipv4 field. Null when reserved_ip_enabled is false. Reserved-IP registration reads this with a for-loop rather than [0], so no single-item scalar coercion is needed."
 }
 
 output "reserved_ip_address" {
