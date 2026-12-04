@@ -225,3 +225,9 @@ jobs:
           else
             echo "No infra change; nothing to plan."
           fi
+
+
+# NOTE: this file must not be modified casually. Removing the `name:` override on
+# `tofu-plan`, changing its job id, or moving its step order all break the
+# required-check context and can un-require the gate. The comment above stays
+# attached to that job only -- do not move it into `detect` or `credentialed-plan`.
