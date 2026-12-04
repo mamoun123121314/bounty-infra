@@ -4,6 +4,7 @@ terraform {
   # and bucket + region only from the infra-plan Environment for the PR-time plan (BI-D23).
   backend "s3" {
     key     = "bounty-infra/tofu.tfstate"
+  # probe comment
     encrypt = true
   }
 }
