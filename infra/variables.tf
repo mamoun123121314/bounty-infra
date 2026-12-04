@@ -27,6 +27,6 @@ variable "reserved_ip_enabled" {
   description = <<-EOT
     SE-MG5: provision the persistent reserved IP only when onboarding a
     program that mandates source-IP registration/deconfliction. Default
-    false — zero standing cost until an operator deliberately flips this.
+    false — zero standing cost until an operator deliberately flips this. (U+2014)
   EOT
 }
