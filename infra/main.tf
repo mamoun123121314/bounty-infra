@@ -41,6 +41,9 @@ provider "vultr" {
 # filters egress at the instance level, so no egress rule is needed either.
 resource "vultr_firewall_group" "scan_vm" {
   description = "bounty-scanner egress-only (no ingress rules attached)"
+  lifecycle {
+    prevent_destroy = false
+  }
 }
 
 # SE-MG5: zero standing cost by default. Vultr bills a reserved IP for as
