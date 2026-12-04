@@ -23,6 +23,7 @@ output "vultr_region" {
   description = "Vultr region used for the reserved IP and (by run-scan.yml) per-scan VMs -- single source of truth, not duplicated as a workflow literal"
 }
 
+# probe5
 output "vultr_plan" {
   value       = var.vultr_plan
   description = "Vultr instance plan used by run-scan.yml for per-scan VMs"
