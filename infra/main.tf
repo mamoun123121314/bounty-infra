@@ -47,7 +47,7 @@ resource "vultr_firewall_group" "scan_vm" {
 # long as it exists (detaching doesn't stop the meter, only deleting does),
 # so this is provisioned only when the operator onboards a program that
 # mandates source-IP registration -- flip reserved_ip_enabled and apply.
-# run-scan.yml always detaches (never deletes) on every scan exit path, so
+# run-scan.yml only detaches an enabled reserved IP (never deletes it), so
 # an enabled reserved IP survives scan-to-scan once provisioned.
 resource "vultr_reserved_ip" "scan_vm" {
   count   = var.reserved_ip_enabled ? 1 : 0
